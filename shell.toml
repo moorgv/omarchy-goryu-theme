@@ -1,0 +1,117 @@
+# Goryu shell surfaces. This file replaces the one Omarchy generates, so
+# its colors must be updated together with colors.toml.
+# Surfaces are solid enough to read without blur, which Omarchy leaves off by
+# default and only hyprland.lua turns on.
+
+[bar]
+background = "#13181b"
+background-alpha = 0.90
+text = "#eff0e8"
+active = "#e0555c"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(e5533dff) rgba(e58c4fcc) rgba(64727a55) rgba(2f383c33) 45deg"
+active-border-foreground = "#d2d4cb"
+
+[controls]
+normal-color = "#d2d4cb"
+normal-fill-alpha = 0.04
+normal-border = "#d2d4cb"
+normal-border-width = 1
+normal-border-alpha = 0.28
+hover-cursor-color = "#eff0e8"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#e5533d"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.40
+focus-color = "#eff0e8"
+focus-fill-alpha = 0.10
+focus-border = "#e5533d"
+focus-border-width = 1
+focus-border-alpha = 0.45
+selected-color = "#eff0e8"
+selected-fill-alpha = 0.18
+selected-border = "#e5533d"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.24
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#13181b"
+background-alpha = 0.95
+text = "#d2d4cb"
+border = "hyprland.active-border"
+border-alpha = 0.45
+
+[tooltip]
+background = "#0e1315"
+background-alpha = 0.96
+text = "#eff0e8"
+border = "hyprland.active-border-foreground"
+border-alpha = 0.32
+
+[notifications]
+background = "#13181b"
+background-alpha = 0.95
+text = "#eff0e8"
+border = "hyprland.active-border"
+border-alpha = 0.55
+countdown = "#e5533d"
+
+[menu]
+background = "#0e1315"
+background-alpha = 0.94
+text = "#eff0e8"
+border = "hyprland.active-border"
+border-alpha = 0.40
+scrim = "#0a0d0f"
+scrim-alpha = 0.55
+selected-background = "#e5533d"
+selected-background-alpha = 0.14
+selected-text = "#eff0e8"
+selected-border = "hyprland.active-border-foreground"
+selected-border-width = 1
+selected-border-alpha = 0.30
+
+[polkit]
+background = "#0e1315"
+background-alpha = 0.96
+text = "#d2d4cb"
+text-error = "#e0555c"
+border = "hyprland.active-border"
+border-error = "#e0555c"
+border-alpha = 0.85
+scrim = "#0a0d0f"
+scrim-alpha = 0.60
+accent = "#e5533d"
+
+[lock]
+background = "#0e1315"
+background-alpha = 0.82
+text = "#eff0e8"
+placeholder = "#959e9c"
+text-error = "#e0555c"
+border = "hyprland.active-border"
+border-active = "hyprland.active-border"
+border-error = "#e0555c"
+border-alpha = 1.0
+selection = "#e5533d"
+selection-alpha = 0.40
+
+[image-picker]
+text = "#eff0e8"
+selected-border = "#e5533d"
+selected-border-alpha = 1.0
+unselected-border = "#d2d4cb"
+unselected-border-alpha = 0.28

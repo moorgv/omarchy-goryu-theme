@@ -1,0 +1,43 @@
+# Goryu: a world of ink, five dragons of colour.
+mode = "dark"
+
+accent = "#e5533d"
+selection = "#2f383c"
+muted = "#64727a"
+
+# A dragon curled round the window: burning head, tail fading into the ink.
+hyprland_active_border = "rgba(e5533dff) rgba(e58c4fcc) rgba(64727a55) rgba(2f383c33) 45deg"
+hyprland_inactive_border = "rgba(2f383c88)"
+
+splash_background = "#0a0d0f"
+splash_foreground = "#eff0e8"
+splash_accent = "#e5533d"
+splash_error = "#e0555c"
+
+# Ink, from the bare sheet to the darkest stroke.
+background = "#13181b"
+dark_background = "#0e1315"
+darker_background = "#0a0d0f"
+lighter_background = "#20272b"
+
+foreground = "#d2d4cb"
+dark_foreground = "#959e9c"
+light_foreground = "#e0e2d9"
+bright_foreground = "#eff0e8"
+
+# The dragons: crimson, gold, jade, the white one's ice, the black one's lightning.
+red = "#e0555c"
+orange = "#e58c4f"
+yellow = "#d9ae5f"
+green = "#5fb596"
+cyan = "#7ab3b8"
+blue = "#8fabd1"
+magenta = "#a78ce2"
+brown = "#93705a"
+
+bright_red = "#f28788"
+bright_yellow = "#f0cf8c"
+bright_green = "#97d6ba"
+bright_cyan = "#a8d3d4"
+bright_blue = "#bbd0ec"
+bright_magenta = "#c8b6f6"
